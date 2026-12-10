@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Dynamic Media 模板{#dynamic-media-templates}
 
@@ -27,7 +27,7 @@ ht-degree: 99%
 >id="assets_dm_templates"
 >title="管理 Dynamic Media 模板"
 >abstract="通过易于使用的所见即所得界面，即时创建并个性化设置图像和文本横幅，并将 Dynamic Media URL 嵌入任何第一方或第三方应用程序中，以打造极具吸引力的体验。 尝试一下！"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="观看视频"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="观看视频"
 
 使用所见即所得模板编辑器创建 Dynamic Media 模板，并包含多个图像和文本图层，以快速创建横幅和宣传单，并在下游应用程序中使用它们。 您还可以为模板中包含的图像和文本图层添加参数，使用 [Dynamic Media URL](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) 实时更新这些图层的值。
 
